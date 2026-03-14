@@ -1,0 +1,23 @@
+{
+  "name": "agent-governance",
+  "version": "1.0.0",
+  "description": "AI DAO 治理代理 - Autonomous AI Governance Agent",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js",
+    "agent": "node agent/index.js",
+    "frontend": "cd frontend && npm run dev"
+  },
+  "keywords": ["ai", "agent", "governance", "dao", "voting", "web3"],
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "ethers": "^6.9.0",
+    "openai": "^4.20.0"
+  }
+}
